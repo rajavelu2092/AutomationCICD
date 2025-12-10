@@ -22,7 +22,7 @@ public class ErrorValidations extends BaseTest{
 		Assert.assertEquals(login.getErrorMessage(), "Incorrect email or password."); 
 	}
 	
-	//Testcase
+	//Testcase #2
 	@Test(enabled=true)
 	public void verifyProductcart() {
 		String productName = "ZARA COAT 3";
